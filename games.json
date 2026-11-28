@@ -24359,6 +24359,31 @@
       "images/gameplay/Tempest Rising/3.webp",
       "images/gameplay/Tempest Rising/4.webp"
     ]
+  },
+  {
+    "id": 956,
+    "titulo": "LEGO DC Super-Villains",
+    "imagen": "images/LEGO DC Super-Villains.webp",
+    "plataforma": "PC",
+    "anio": "2018",
+    "genero": "ACT/ADV",
+    "update": "---",
+    "tamano": "18 GB",
+    "precio": "150 Cup",
+    "descripcion": "LEGO DC Super-Villains es un videojuego de acción y aventura ambientado en el universo de DC Comics, donde los villanos se convierten en los protagonistas. Crea tu propio supervillano y únete al Joker, Harley Quinn, Lex Luthor y otros personajes de la Injustice League para sembrar el caos. Explora escenarios de mundo abierto, resuelve puzles, combate contra héroes y villanos y disfruta de una divertida historia llena de humor al estilo LEGO. Descubre quién está detrás de una misteriosa amenaza que ha puesto en peligro el universo DC.",
+    "SO": "Windows 7 64-bit",
+    "Procesador": "Intel Core i3-4130",
+    "RAM": "4 GB",
+    "Graficos": "GTX 660 Ti / R9 280X",
+    "DirectX": "DirectX 11",
+    "notas": "---",
+    "incluye": "DC Super Heroes: TV Character Pack, DC Super-Villains: TV Character Pack, Justice League Dark Character Pack, Aquaman Movie Part 1 Level/Character Pack, Aquaman Movie Part 2 Level/Character Pack, DC Movie Character Pack, Young Justice Animated Series Level/Character Pack, Shazam Movie Part 1 Level/Character Pack, Shazam Movie Part 2 Level/Character Pack, Batman: The Animated Series Level/Character Pack",
+    "imagenes": [
+      "images/gameplay/LEGO DC Super-Villains/1.webp",
+      "images/gameplay/LEGO DC Super-Villains/2.webp",
+      "images/gameplay/LEGO DC Super-Villains/3.webp",
+      "images/gameplay/LEGO DC Super-Villains/4.webp"
+    ]
   }
   
 
