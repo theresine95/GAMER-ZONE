@@ -24409,6 +24409,32 @@
       "images/gameplay/Solo Leveling Arise Overdrive/3.webp",
       "images/gameplay/Solo Leveling Arise Overdrive/4.webp"
     ]
+  },
+  {
+    "id": 958,
+    "titulo": "The Lord of the Rings The Battle for Middle-Earth Collection",
+    "imagen": "images/The Lord of the Rings The Battle for Middle-Earth Collection.webp",
+    "plataforma": "PC",
+    "anio": "2004",
+    "genero": "RTS",
+    "update": "(02/08/2026)",
+    "tamano": "9 GB",
+    "precio": "100 Cup",
+    "descripcion": "The Lord of the Rings: The Battle for Middle-Earth Collection reúne la trilogía de estrategia en tiempo real ambientada en el universo de J.R.R. Tolkien. Dirige los ejércitos de la Tierra Media, construye fortalezas, administra recursos y participa en gigantescas batallas entre las fuerzas del bien y del mal. Incluye The Battle for Middle-Earth, The Battle for Middle-Earth II y su expansión The Rise of the Witch-king. Revive las campañas inspiradas en las películas y libros, controla facciones emblemáticas como Gondor, Rohan, Mordor e Isengard y lucha por el destino de la Tierra Media.",
+    "SO": "Windows XP",
+    "Procesador": "Pentium 4 1.6 GHz",
+    "RAM": "256 MB",
+    "Graficos": "GeForce 3 64 MB",
+    "DirectX": "DirectX 9.0c",
+    "notas": "---",
+    "incluye": "The Battle for Middle-Earth II, The Rise of the Witch-king",
+    "imagenes": [
+      "images/gameplay/The Lord of the Rings The Battle for Middle-Earth Collection/1.webp",
+      "images/gameplay/The Lord of the Rings The Battle for Middle-Earth Collection/2.webp",
+      "images/gameplay/The Lord of the Rings The Battle for Middle-Earth Collection/3.webp",
+      "images/gameplay/The Lord of the Rings The Battle for Middle-Earth Collection/4.webp"
+    ],
+    "abreviatura": "bfme"
   }
 
   
