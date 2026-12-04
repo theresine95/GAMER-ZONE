@@ -3475,7 +3475,7 @@
   {
     "id": 145,
     "titulo": "Company of Heroes Complete Edition",
-    "imagen": "images/Company of Heroes Complete Edition.webp",
+    "imagen": "images/Company of Heroes 1 Complete Edition.webp",
     "plataforma": "PC",
     "anio": "2006",
     "genero": "RTS/TAC",
@@ -3495,7 +3495,8 @@
       "images/gameplay/Company of Heroes Complete Edition/2.webp",
       "images/gameplay/Company of Heroes Complete Edition/3.webp",
       "images/gameplay/Company of Heroes Complete Edition/4.webp"
-    ]
+    ],
+    "abreviatura": "coh"
   },
   {
     "id": 146,
@@ -24435,6 +24436,32 @@
       "images/gameplay/The Lord of the Rings The Battle for Middle-Earth Collection/4.webp"
     ],
     "abreviatura": "bfme"
+  },
+  {
+    "id": 959,
+    "titulo": "Company of Heroes 2",
+    "imagen": "images/Company of Heroes 2.webp",
+    "plataforma": "PC",
+    "anio": "2013",
+    "genero": "RTS/TAC",
+    "update": "(15/06/2022)",
+    "tamano": "29 GB",
+    "precio": "150 Cup",
+    "descripcion": "Company of Heroes 2 es un juego de estrategia en tiempo real ambientado en la Segunda Guerra Mundial, donde comandas al Ejército Rojo durante el conflicto en el frente oriental. Dirige escuadrones de infantería, vehículos blindados y unidades militares, administra recursos y conquista posiciones estratégicas mientras aprovechas el terreno y las condiciones climáticas. Participa en intensas batallas tácticas inspiradas en acontecimientos históricos y demuestra tus habilidades como comandante para cambiar el rumbo de la guerra.",
+    "SO": "Windows Vista 32 bits",
+    "Procesador": "Intel Core2 Duo 2 GHz",
+    "RAM": "2 GB",
+    "Graficos": "512 MB DX10",
+    "DirectX": "DirectX 10",
+    "notas": "Se recomienda SSD",
+    "incluye": "The Western Front Armies, Ardennes Assault, The British Forces, Case Blue Mission Pack, Victory at Stalingrad Mission Pack, Southern Fronts Mission Pack",
+    "imagenes": [
+      "images/gameplay/Company of Heroes 2/1.webp",
+      "images/gameplay/Company of Heroes 2/2.webp",
+      "images/gameplay/Company of Heroes 2/3.webp",
+      "images/gameplay/Company of Heroes 2/4.webp"
+    ],
+    "abreviatura": "coh"
   }
 
   
