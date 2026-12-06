@@ -24462,6 +24462,36 @@
       "images/gameplay/Company of Heroes 2/4.webp"
     ],
     "abreviatura": "coh"
+  },
+  {
+    "id": 960,
+    "titulo": "Grand Thef Auto VI",
+    "imagen": "images/Grand Thef Auto VI.webp",
+    "plataforma": "PC",
+    "anio": "2026",
+    "genero": "ACT/OW",
+    "update": "---",
+    "tamano": "195 GB",
+    "precio": "500 Cup",
+    "descripcion": "Grand Theft Auto VI es un videojuego de acción y aventura de mundo abierto desarrollado por Rockstar Games. La historia sigue a Jason Duval y Lucia Caminos, una pareja de delincuentes que se ve envuelta en una peligrosa conspiración criminal tras un atraco fallido. Explora el estado ficticio de Leonida, recorre Vice City, participa en persecuciones, tiroteos, robos y numerosas actividades mientras ambos protagonistas intentan sobrevivir y alcanzar sus objetivos en un mundo abierto lleno de posibilidades.",
+    "SO": "Windows 10/11 64-bit",
+    "Procesador": "Ryzen 5 3600 / Intel Core i5-10400",
+    "RAM": "16 GB",
+    "Graficos": "GPU with 8 GB of VRAM",
+    "DirectX": "DirectX 12 o Vulkan",
+    "notas": [
+      "Se recomienda SSD",
+      "Se recomienda un procesador moderno y un sistema operativo de 64 bits con 20 - 24 GB de RAM y GPU con 12-16 GB de VRAM.",
+      "Por debajo de estas especificaciones es posible ejecutar el juego pero el rendimiento o la cantidad de fallos visuales podrían resultar inaceptables (esto podría mejorar con el tiempo)"
+      ],
+    "incluye": "---",
+    "imagenes": [
+      "images/gameplay/Grand Thef Auto VI/1.webp",
+      "images/gameplay/Grand Thef Auto VI/2.webp",
+      "images/gameplay/Grand Thef Auto VI/3.webp",
+      "images/gameplay/Grand Thef Auto VI/4.webp"
+    ],
+    "abreviatura": "gta"
   }
 
   

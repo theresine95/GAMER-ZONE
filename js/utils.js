@@ -15,6 +15,7 @@ function normalizar(texto) {
 
 const ESTRENOS_IDS = [
 
+960,
 947,
 931,
 925,
@@ -45,8 +46,7 @@ const ESTRENOS_IDS = [
 957,
 677,
 901,
-489,
-207
+489
 
 ];
 
