@@ -24480,8 +24480,8 @@
     "Graficos": "GPU with 8 GB of VRAM",
     "DirectX": "DirectX 12 o Vulkan",
     "notas": [
-      "Se recomienda SSD",
-      "Se recomienda un procesador moderno y un sistema operativo de 64 bits con 20 - 24 GB de RAM y GPU con 12-16 GB de VRAM.",
+      "Se recomienda SSD", 
+      "Se recomienda un procesador moderno y un sistema operativo de 64 bits con 20 - 24 GB de RAM y GPU con 12-16 GB de VRAM.", 
       "Por debajo de estas especificaciones es posible ejecutar el juego pero el rendimiento o la cantidad de fallos visuales podrían resultar inaceptables (esto podría mejorar con el tiempo)"
       ],
     "incluye": "---",
