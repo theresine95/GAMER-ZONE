@@ -24492,6 +24492,31 @@
       "images/gameplay/GTA VI/4.webp"
     ],
     "abreviatura": "gta"
+  },
+  {
+    "id": 961,
+    "titulo": "Onimusha Way of the Sword",
+    "imagen": "images/Onimusha Way of the Sword.webp",
+    "plataforma": "PC",
+    "anio": "2026",
+    "genero": "ACT/ADV/SL",
+    "update": "(25/08/2026)",
+    "tamano": "53 GB",
+    "precio": "200 Cup",
+    "descripcion": "Onimusha: Way of the Sword es un videojuego de acción y aventura desarrollado y publicado por Capcom. La historia sigue a Miyamoto Musashi, un legendario espadachín que recibe el poder del Guantelete Oni y se enfrenta a los Genma, criaturas demoníacas que amenazan el Japón del período Edo. Explora una versión oscura y sobrenatural del Kioto histórico, combate enemigos mediante intensos duelos con espada, ejecuta contraataques y absorbe almas para obtener nuevas habilidades mientras descubres el destino del protagonista.",
+    "SO": "Windows 11 64-bit",
+    "Procesador": "Intel i5-8400 / Ryzen 3 3100",
+    "RAM": "16 GB",
+    "Graficos": "GTX 1660 6GB / RX 5500 XT 8GB",
+    "DirectX": "DirectX 12",
+    "notas": "Se recomienda SSD",
+    "incluye": "---",
+    "imagenes": [
+      "images/gameplay/Onimusha Way of the Sword/1.webp",
+      "images/gameplay/Onimusha Way of the Sword/2.webp",
+      "images/gameplay/Onimusha Way of the Sword/3.webp",
+      "images/gameplay/Onimusha Way of the Sword/4.webp"
+    ]
   }
 
   
