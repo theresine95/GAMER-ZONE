@@ -24517,6 +24517,31 @@
       "images/gameplay/Onimusha Way of the Sword/3.webp",
       "images/gameplay/Onimusha Way of the Sword/4.webp"
     ]
+  },
+  {
+    "id": 962,
+    "titulo": "Phantom Blade Zero",
+    "imagen": "images/Phantom Blade Zero.webp",
+    "plataforma": "PC",
+    "anio": "2026",
+    "genero": "ACT/ADV/RPG/SL",
+    "update": "---",
+    "tamano": "140 GB",
+    "precio": "300 Cup",
+    "descripcion": "Phantom Blade Zero es un videojuego de acción y rol desarrollado por S-GAME Studio, que combina las artes marciales chinas tradicionales, la fantasía oscura y elementos sobrenaturales en una experiencia de combate inspirada en el cine wuxia. La historia sigue a Soul, un guerrero acusado injustamente del asesinato de su maestro, que dispone de tan solo 66 días de vida para descubrir la verdad detrás de una conspiración que amenaza con destruir su mundo. A lo largo de su aventura deberá enfrentarse a peligrosos asesinos, maestros de artes marciales y criaturas sobrenaturales, utilizando un amplio arsenal de armas, técnicas de kung-fu y movimientos especiales en intensos combates con espada.",
+    "SO": "Windows 10/11 64-bit",
+    "Procesador": "i7-8700K / Ryzen 5 3600",
+    "RAM": "16 GB",
+    "Graficos": "GTX 1660 6GB / RX 5500 XT 8GB",
+    "DirectX": "DirectX 12",
+    "notas": "Se recomienda SSD",
+    "incluye": "Deluxe Edition Upgrade Pack",
+    "imagenes": [
+      "images/gameplay/Phantom Blade Zero/1.webp",
+      "images/gameplay/Phantom Blade Zero/2.webp",
+      "images/gameplay/Phantom Blade Zero/3.webp",
+      "images/gameplay/Phantom Blade Zero/4.webp"
+    ]
   }
 
   
