@@ -9105,8 +9105,8 @@
     "plataforma": "PC",
     "anio": "2025",
     "genero": "MV/ACT/ADV/PLAT/IND",
-    "update": "---",
-    "tamano": "1.9 GB",
+    "update": "(11/12/2026)",
+    "tamano": "2.25 GB",
     "precio": "50 Cup",
     "descripcion": "Secuela de Hollow Knight protagonizada por Hornet, quien viaja a un reino desconocido dominado por seda y canciones. Explora territorios nuevos, combate enemigos y jefes, fabrica herramientas y desbloquea habilidades mientras descubre los misterios que rodean su captura y ascenso por este mundo.",
     "SO": "Windows 10 64-bit",
@@ -9115,7 +9115,7 @@
     "Gráficos": "GeForce GTX 960",
     "DirectX": "11",
     "notas": "---",
-    "incluye": "---",
+    "incluye": "Sea of Sorrow",
     "imagenes": [
       "images/gameplay/Hollow Knight Silksong/1.webp",
       "images/gameplay/Hollow Knight Silksong/2.webp",
@@ -24541,6 +24541,31 @@
       "images/gameplay/Phantom Blade Zero/2.webp",
       "images/gameplay/Phantom Blade Zero/3.webp",
       "images/gameplay/Phantom Blade Zero/4.webp"
+    ]
+  },
+  {
+    "id": 963,
+    "titulo": "Insurgency Sandstorm",
+    "imagen": "images/Insurgency Sandstorm.webp",
+    "plataforma": "PC",
+    "anio": "2018",
+    "genero": "FPS/TAC/ACT",
+    "update": "(15/07/2026)",
+    "tamano": "16 GB",
+    "precio": "100 Cup",
+    "descripcion": "Insurgency: Sandstorm es un videojuego de disparos táctico en primera persona desarrollado por New World Interactive, que ofrece intensos combates militares modernos con un enfoque realista en el manejo de armas, la balística y el trabajo en equipo. Ambientado en escenarios de guerra contemporánea en Oriente Medio, los jugadores participan en enfrentamientos entre fuerzas de seguridad e insurgentes a través de diferentes modos competitivos y cooperativos. La experiencia destaca por sus combates letales, donde cada disparo cuenta, la munición es limitada y la coordinación con los compañeros resulta fundamental para sobrevivir y cumplir los objetivos de cada misión.",
+    "SO": "Windows 10/11 64-bit",
+    "Procesador": "i5-4440 / FX-6300",
+    "RAM": "8 GB",
+    "Gráficos": "GTX 760 / HD 7970",
+    "DirectX": "DirectX 11",
+    "notas": "Se recomienda SSD",
+    "incluye": "Year 1 Pass, Year 2 Pass, Year 3 Pass, Year 4 Pass, High Resolution Texture Pack",
+    "imagenes": [
+      "images/gameplay/Insurgency Sandstorm/1.webp",
+      "images/gameplay/Insurgency Sandstorm/2.webp",
+      "images/gameplay/Insurgency Sandstorm/3.webp",
+      "images/gameplay/Insurgency Sandstorm/4.webp"
     ]
   }
 
