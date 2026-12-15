@@ -24567,6 +24567,31 @@
       "images/gameplay/Insurgency Sandstorm/3.webp",
       "images/gameplay/Insurgency Sandstorm/4.webp"
     ]
+  },
+  {
+    "id": 964,
+    "titulo": "Avatar Legends The Fighting Game",
+    "imagen": "images/Avatar Legends The Fighting Game.webp",
+    "plataforma": "PC",
+    "anio": "2026",
+    "genero": "FGT/ARC",
+    "update": "---",
+    "tamano": "7 GB",
+    "precio": "100 Cup",
+    "descripcion": "Avatar Legends: The Fighting Game es un videojuego de lucha en 2D desarrollado por Gameplay Group International y publicado por Paramount Games, basado en el universo de Avatar: The Last Airbender y The Legend of Korra. Ofrece combates individuales en los que puedes controlar a personajes emblemáticos de la franquicia, cada uno con estilos de lucha y habilidades elementales propias. Incluye un modo historia con una trama original, modo arcade, enfrentamientos locales y online, partidas clasificatorias y un completo modo entrenamiento. Su apartado visual destaca por las animaciones dibujadas a mano, mientras que su sistema de combate combina movimientos especiales, combos y técnicas inspiradas en el dominio de los elementos.",
+    "SO": "Windows 7 64-bit",
+    "Procesador": "Intel i5-7500 / Ryzen 5 2600",
+    "RAM": "---",
+    "Gráficos": "GTX 970 / RX 570",
+    "DirectX": "DirectX 11",
+    "notas": "---",
+    "incluye": "Year 1 Pass, Deluxe Edition Upgrade",
+    "imagenes": [
+      "images/gameplay/Avatar Legends The Fighting Game/1.webp",
+      "images/gameplay/Avatar Legends The Fighting Game/2.webp",
+      "images/gameplay/Avatar Legends The Fighting Game/3.webp",
+      "images/gameplay/Avatar Legends The Fighting Game/4.webp"
+    ]
   }
 
   
