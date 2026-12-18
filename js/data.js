@@ -20,6 +20,12 @@ async function cargarJuegos() {
     const res = await fetch("games.json");
 
     juegos = await res.json();
+
+    juegos.forEach(juego => {
+
+    juego.precio = calcularPrecioJuego(juego);
+
+});
     
     
    

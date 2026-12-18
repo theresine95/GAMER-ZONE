@@ -557,7 +557,7 @@ function enviarCarritoWhatsApp() {
 
         mensaje += `📦 Tamaño: ${juego.tamano}\n`;
 
-        mensaje += `💰 Precio: ${juego.precio} Cup\n\n`;
+        mensaje += `💰 Precio: ${juego.precio}\n\n`;
 
         totalPrecio += parseFloat(juego.precio) || 0;
 
