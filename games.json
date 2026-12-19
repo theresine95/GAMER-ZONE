@@ -24592,6 +24592,32 @@
       "images/gameplay/Avatar Legends The Fighting Game/3.webp",
       "images/gameplay/Avatar Legends The Fighting Game/4.webp"
     ]
+  },
+  {
+    "id": 965,
+    "titulo": "Final Fantasy Resonance",
+    "imagen": "images/Final Fantasy Resonance.webp",
+    "plataforma": "PC",
+    "anio": "2026",
+    "genero": "RPG/JRPG",
+    "update": "---",
+    "tamano": "12 GB",
+    "precio": " Cup",
+    "descripcion": "FINAL FANTASY RESONANCE es un RPG japonés desarrollado por Square Enix y LANCARSE Ltd., que combina gráficos HD-2D con escenarios tridimensionales y personajes de estilo pixel art. La historia sigue a Rain y Lasswell, dos jóvenes caballeros del reino de Grandshelt que emprenden una aventura para proteger los cristales y enfrentarse a una misteriosa amenaza. Cuenta con combates por turnos estratégicos, invocaciones conocidas como Visions, personalización del grupo, exploración, chocobos, espers y numerosos desafíos opcionales. También incluye apariciones de personajes emblemáticos de la franquicia Final Fantasy.",
+    "SO": "Windows 11 64-bit",
+    "Procesador": "Ryzen 3 2300X / Core i3-8100",
+    "RAM": "8 GB RAM",
+    "Gráficos": "GTX 1650 / RX 6400",
+    "DirectX": "DirectX 12",
+    "notas": "---",
+    "incluye": "Digital Deluxe Upgrade, Original Soundtrack",
+    "imagenes": [
+      "images/gameplay/Final Fantasy Resonance/1.webp",
+      "images/gameplay/Final Fantasy Resonance/2.webp",
+      "images/gameplay/Final Fantasy Resonance/3.webp",
+      "images/gameplay/Final Fantasy Resonance/4.webp"
+    ],
+    "abreviatura": "FF"
   }
 
   
