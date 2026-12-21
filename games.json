@@ -24618,6 +24618,32 @@
       "images/gameplay/Final Fantasy Resonance/4.webp"
     ],
     "abreviatura": "FF"
+  },
+  {
+    "id": 966,
+    "titulo": "The Adventures of Elliot The Millennium Tales",
+    "imagen": "images/The Adventures of Elliot The Millennium Tales.webp",
+    "plataforma": "PC",
+    "anio": "2026",
+    "genero": "ACT/ADV/RPG",
+    "update": "(10/07/2026)",
+    "tamano": "15 GB",
+    "precio": " Cup",
+    "descripcion": "The Adventures of Elliot: The Millennium Tales es un RPG de acción desarrollado por Square Enix y Claytechworks, que combina gráficos HD-2D con combates en tiempo real y exploración de escenarios tridimensionales. La historia sigue a Elliot, un joven aventurero acompañado por el hada Faie, quienes emprenden un peligroso viaje para salvar a la princesa Heuria y descubrir los misterios de una antigua civilización. La aventura transcurre a través de cuatro épocas diferentes, con enemigos, mazmorras, ruinas antiguas y numerosos secretos por descubrir. Cuenta con siete tipos de armas, habilidades mágicas, personalización mediante Magicite y combates estratégicos.",
+    "SO": "Windows 11 64-bit",
+    "Procesador": "Ryzen 3 3100 / Core i3-8100",
+    "RAM": "16 GB RAM",
+    "Gráficos": "RX 5500 XT / GTX 1650",
+    "DirectX": "DirectX 12",
+    "Almacenamiento": "20 GB libres",
+    "notas": "---",
+    "incluye": "Digital Deluxe Upgrade, Original Soundtrack",
+    "imagenes": [
+      "images/gameplay/The Adventures of Elliot The Millennium Tales/1.webp",
+      "images/gameplay/The Adventures of Elliot The Millennium Tales/2.webp",
+      "images/gameplay/The Adventures of Elliot The Millennium Tales/3.webp",
+      "images/gameplay/The Adventures of Elliot The Millennium Tales/4.webp"
+    ]
   }
 
   
