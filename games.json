@@ -24644,6 +24644,33 @@
       "images/gameplay/The Adventures of Elliot The Millennium Tales/3.webp",
       "images/gameplay/The Adventures of Elliot The Millennium Tales/4.webp"
     ]
+  },
+  {
+    "id": 967,
+    "titulo": "Castlevania Belmont's Curse",
+    "imagen": "images/Castlevania Belmont's Curse.webp",
+    "plataforma": "PC",
+    "anio": "2026",
+    "genero": "ACT/ADV/MV",
+    "update": "---",
+    "tamano": "6 GB",
+    "precio": " Cup",
+    "descripcion": "Castlevania: Belmont's Curse es un videojuego de acción y aventura en 2D desarrollado por Konami y Evil Empire, con la colaboración de Motion Twin. La historia transcurre en París durante el año 1499 y sigue a Rose Belmont, hija de Trevor Belmont, quien debe enfrentarse a una invasión de criaturas monstruosas y descubrir los oscuros secretos que se esconden bajo un misterioso castillo. El juego combina combates dinámicos con el legendario látigo Vampire Killer, exploración de escenarios góticos, enfrentamientos contra poderosos jefes y un sistema de armas, reliquias y habilidades mágicas que permite personalizar el estilo de combate.",
+    "SO": "Windows 11 64-bit",
+    "Procesador": "Intel Core i5-8400",
+    "RAM": "16 GB RAM",
+    "Gráficos": "GeForce GTX 1650",
+    "DirectX": "DirectX 11",
+    "Almacenamiento": "10 GB libres",
+    "notas": "---",
+    "incluye": "---",
+    "imagenes": [
+      "images/gameplay/Castlevania Belmont's Curse/1.webp",
+      "images/gameplay/Castlevania Belmont's Curse/2.webp",
+      "images/gameplay/Castlevania Belmont's Curse/3.webp",
+      "images/gameplay/Castlevania Belmont's Curse/4.webp"
+    ],
+    "abreviatura": "cv"
   }
 
   
