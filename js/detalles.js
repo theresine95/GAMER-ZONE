@@ -526,7 +526,11 @@ function obtenerNombresGeneros(genero) {
         CF: "Ciencia-Ficción",
         NADV: "Aventura narrativa",
         COOP: "Coperativo",
-        MOBA: "MOBA"
+        MOBA: "MOBA",
+        PORT: "Port",
+        EMU: "Emulado",
+        HV: "Hypervisor"
+        
     };
 
     return String(genero || "")
