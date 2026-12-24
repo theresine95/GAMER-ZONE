@@ -91,7 +91,9 @@ async function buscarJuegos(e) {
 
         normalizar(String(juego.anio)).includes(texto) ||
 
-        normalizar(String(juego.abreviatura)).includes(texto)
+        normalizar(String(juego.abreviatura)).includes(texto) ||
+
+        normalizar(String(juego.precio)).includes(texto)
 
     );
 
