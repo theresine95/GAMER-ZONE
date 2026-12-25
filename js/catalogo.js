@@ -38,6 +38,14 @@ async function mostrarCatalogo(juegos, esEstrenos = false){
 
 function crearTarjeta(juego){
 
+    const generos = String(
+        juego.genero ?? juego.generos ?? ""
+    ).split("/");
+
+    const esPort = generos.some(
+        g => g.trim().toUpperCase() === "PORT"
+    );
+
     return `
 
     <div class="box" data-id="${juego.id}">
@@ -47,6 +55,12 @@ function crearTarjeta(juego){
             ${juego.nuevo ? `
                 <span class="badge-new">
                     NEW!!!
+                </span>
+            ` : ""}
+
+            ${esPort ? `
+                <span class="badge-port">
+                    PORT
                 </span>
             ` : ""}
 

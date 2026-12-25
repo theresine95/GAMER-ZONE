@@ -2639,6 +2639,93 @@ CARRITO
     }
 }
 
+/* ==========================
+   BANDA PORT
+   ========================== */
+
+.badge-port{
+    position: absolute;
+    top: 14px;
+    right: -36px;
+    width: 120px;
+    padding: 6px 0;
+
+    background: linear-gradient(
+        180deg,
+        #3a3a3a 0%,
+        #151515 45%,
+        #000000 100%
+    );
+
+    color: #fff;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-align: center;
+    text-transform: uppercase;
+
+    transform: rotate(45deg);
+
+    z-index: 20;
+    overflow: hidden;
+    pointer-events: none;
+    user-select: none;
+
+    text-shadow:
+        0 1px 2px rgba(0,0,0,.45),
+        0 0 5px rgba(255,255,255,.35);
+
+    box-shadow:
+        0 3px 10px rgba(0,0,0,.35),
+        0 0 10px rgba(255,255,255,.12);
+}
+
+/* Brillo deslizante PORT */
+
+.badge-port::before{
+    content: "";
+    position: absolute;
+
+    top: -30%;
+    right: -45%;
+
+    width: 50px;
+    height: 170%;
+
+    background: linear-gradient(
+        to left,
+        transparent,
+        rgba(255,255,255,.18),
+        rgba(255,255,255,.45),
+        rgba(255,255,255,.18),
+        transparent
+    );
+
+    transform: rotate(-18deg);
+
+    filter: blur(1px);
+
+    animation: badgeShinePort 8s linear infinite;
+}
+
+/* Animación del brillo PORT */
+
+@keyframes badgeShinePort{
+
+    0%{
+        right: -45%;
+    }
+
+    20%{
+        right: 145%;
+    }
+
+    100%{
+        right: 145%;
+    }
+
+}
+
 
 
 .details-cover-wrapper{
