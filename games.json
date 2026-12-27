@@ -24701,6 +24701,32 @@
       "images/gameplay/Mandragora Whispers of the Witch Tree/3.webp",
       "images/gameplay/Mandragora Whispers of the Witch Tree/4.webp"
     ]
+  },
+  {
+    "id": 970,
+    "titulo": "Diablo III Eternal Collection",
+    "imagen": "images/Diablo III Eternal Collection.webp",
+    "plataforma": "PC",
+    "anio": "2026",
+    "genero": "RPG/DL/PORT",
+    "update": "---",
+    "tamano": "27 GB",
+    "precio": " Cup",
+    "descripcion": "Diablo III Eternal Collection es un RPG de acción y fantasía oscura con mecánicas de hack and slash y combates contra hordas de demonios. Esta versión es un port no oficial para PC de la edición de PlayStation 4, que reúne el juego original y sus expansiones. Ambientado en el mundo de Santuario, el jugador debe enfrentarse a las fuerzas de los Infiernos Abrasadores, explorar mazmorras, derrotar poderosos jefes, conseguir equipamiento legendario y desarrollar diferentes clases de personajes. Incluye cooperativo local para hasta cuatro jugadores.",
+    "SO": "Windows 10/11 64 bits",
+    "Procesador": "Intel 2ª Gen / AMD FX",
+    "RAM": "---",
+    "Gráficos": "Compatible con Vulkan 1.3",
+    "DirectX": "No requiere",
+    "Almacenamiento": "27 GB",
+    "notas": "---",
+    "incluye": "Reaper of Souls, Rise of the Necromancer",
+    "imagenes": [
+      "images/gameplay/Diablo III Eternal Collection/1.webp",
+      "images/gameplay/Diablo III Eternal Collection/2.webp",
+      "images/gameplay/Diablo III Eternal Collection/3.webp",
+      "images/gameplay/Diablo III Eternal Collection/4.webp"
+    ]
   }
 
   
