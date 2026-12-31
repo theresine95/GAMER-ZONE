@@ -24727,6 +24727,32 @@
       "images/gameplay/Diablo III Eternal Collection/3.webp",
       "images/gameplay/Diablo III Eternal Collection/4.webp"
     ]
+  },
+  {
+    "id": 971,
+    "titulo": "Cities Skylines",
+    "imagen": "images/Cities Skylines.webp",
+    "plataforma": "PC",
+    "anio": "2015",
+    "genero": "CITY/SIM/STR",
+    "update": "(15/04/2026)",
+    "tamano": "8 GB",
+    "precio": " Cup",
+    "descripcion": "Cities: Skylines es un simulador de construcción y gestión de ciudades desarrollado por Colossal Order. El jugador debe diseñar y administrar su propia metrópolis, construir carreteras, viviendas, industrias y servicios públicos, gestionar el tráfico, la economía, la electricidad, el agua y la educación, y satisfacer las necesidades de sus ciudadanos mientras expande su ciudad.",
+    "SO": "Windows 10 64 bits",
+    "Procesador": "i7-930 / AMD FX-6350",
+    "RAM": "8 GB",
+    "Gráficos": "GTS 450 / AMD R7 250",
+    "DirectX": "9.0c",
+    "Almacenamiento": "4 GB",
+    "notas": "---",
+    "incluye": "Deluxe Edition Upgrade Pack, After Dark, Snowfall, Natural Disasters, Mass Transit, Green Cities, Concerts, Parklife, Industries, Campus, Sunset Harbor, Airports, Plazas & Promenades, Financial Districts, Hotels & Retreats, Race Day, Art Deco, High-Tech Buildings, European Suburbia, Modern City Center, Modern Japan, Train Stations, Bridges & Piers, Vehicles of the World, Map Pack, University City, Map Pack 2, Africa in Miniature, Sports Venues, Shopping Malls, Mid-Century Modern, Seaside Resorts, Heart of Korea, Skyscrapers, Brooklyn & Queens, Railroads of Japan, Industrial Evolution, Mountain Village, Map Pack 3, Countryside, Emerging Downtown, Shops of Shibuya, Map Pack 4, Renewed History, Iconic Brutalism, Relaxation Station, Rock City Radio, All That Jazz, Country Road Radio, Synthetic Dawn Radio, Deep Focus Radio, Campus Radio, Downtown Radio, Coast to Coast Radio, Rail Hawk Radio, Sunny Breeze Radio, On Air Radio, Calm the Mind Radio, Kpop Station, 80's Downtown Beat, African Vibes, JADIA Radio, 80's Movies Tunes, Pop-Punk Radio, Shoreline Radio, Paradise Radio, 90's Pop Radio, Piano Tunes Radio, Alpine Tunes Radio, Harvest Harmony, Harumi Nights FM, 8 Gear Radio",
+    "imagenes": [
+      "images/gameplay/Cities Skylines/1.webp",
+      "images/gameplay/Cities Skylines/2.webp",
+      "images/gameplay/Cities Skylines/3.webp",
+      "images/gameplay/Cities Skylines/4.webp"
+    ]
   }
 
   
